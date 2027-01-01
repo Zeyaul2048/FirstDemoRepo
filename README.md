@@ -1,4 +1,4 @@
 # FirstDemoRepo
 This is my first Demo repository. 
 <br>
-Author name : Zeyaul Haque
+Author name : Zeyaul Haq
